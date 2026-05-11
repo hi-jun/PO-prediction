@@ -1,0 +1,22 @@
+# local/runtime
+.codex/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# experiment logs/checkpoints
+SceneInformer/outputs/
+SceneInformer/lightning_logs/
+**/checkpoints/
+*.ckpt
+
+# datasets / large raw files
+ngsim_sceneinformer_dataset/
+raw_highD/
+raw_data_ngsim/US-101/
+raw_data_ngsim/I-80/
+raw_data_ngsim/*.mat
+raw_data_ngsim/*.tgz
+raw_data_ngsim/*.zip
+raw_data_ngsim/*.tar.gz
+.codex
